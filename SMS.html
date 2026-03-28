@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Dada 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Card Style */
+.container {
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+    width: 80%;
+    max-width: 500px;
+}
+
+/* Heading */
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Stylish Name */
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 50px;
+    color: #ffd700;
+}
+
+/* Message */
+#msg {
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+    min-height: 80px;
+    transition: 0.5s;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ffd700;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎂 Happy Birthday</h1>
+    <div class="name">Tushar Dada 💙</div>
+
+    <div id="msg">Click below for a message 💌</div>
+
+    <button onclick="next()">Next</button>
+</div>
+
+<script>
+let messages = [
+"Dear Dada 💙",
+"You are not just my brother… you are my strength 😇",
+"You always support me and guide me ✨",
+"I feel lucky to have you in my life 😊",
+"May your dreams come true 🌟",
+"Stay happy forever 💖",
+"🎂 Happy Birthday once again 🎂"
+];
+
+let i = 0;
+
+function next() {
+    if(i < messages.length){
+        document.getElementById("msg").innerHTML = messages[i];
+        i++;
+    }
+}
+</script>
+
+</body>
+</html>
